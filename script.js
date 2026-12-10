@@ -63,7 +63,7 @@ const BOT_LINK = 'https://t.me/trip_wire_super_bot?start=db32fa9ea54e';
     const W = stage.clientWidth, H = stage.clientHeight, w = els[i].offsetWidth, h = els[i].offsetHeight;
     const [c, r] = SLOT[i];
     const side = Math.max(6, W * .03);
-    const zig = r === 1 ? Math.min(14, W * .025) : 0;
+    const zig = r === 1 && W > 420 ? 14 : 0;
     return { x: c ? W - w - side - zig : side + zig, y: 14 + r * ((H - h - 28) / 2) };
   };
   const place = () => {

@@ -23,7 +23,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="motion.css">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=2">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -312,7 +312,7 @@
     <form class="form" id="leadForm" novalidate>
       <label>Имя<input name="name" autocomplete="name" required></label>
       <label>Телефон или Telegram<input name="contact" autocomplete="tel" required></label>
-      <label>Компания <small>необязательно</small><input name="company" autocomplete="organization"></label>
+      <label><span>Компания <small>необязательно</small></span><input name="company" autocomplete="organization"></label>
       <label>Что нужно
         <select name="topic">
           <option>Разработать с нуля</option>
@@ -322,7 +322,7 @@
           <option>Пока не знаю, нужна консультация</option>
         </select>
       </label>
-      <label>Задача <small>необязательно</small><textarea name="message" rows="4"></textarea></label>
+      <label><span>Задача <small>необязательно</small></span><textarea name="message" rows="4"></textarea></label>
       <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
       <label class="form__ok"><input type="checkbox" name="consent" required><span>Даю согласие на обработку персональных данных по <a href="privacy.html" target="_blank" rel="noopener">политике конфиденциальности</a></span></label>
       <button class="btn btn--main" type="submit">Отправить заявку</button>
@@ -340,7 +340,7 @@
 </footer>
 
 <script src="motion.js" defer></script>
-<script src="script.js?v=1" defer></script>
+<script src="script.js?v=2" defer></script>
 <script src="cookie.js" defer></script>
 </body>
 </html>
