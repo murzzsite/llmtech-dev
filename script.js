@@ -1,6 +1,6 @@
 const LEAD_ENDPOINT = 'https://lead-relay.leestygpt.workers.dev/lead/6GWQ542VYW';
 // Бот-разбор задачи. После переноса на другой аккаунт ссылку поменять здесь и в index.html.
-const BOT_LINK = 'https://t.me/trip_wire_super_bot?start=db32fa9ea54e';
+const BOT_LINK = 'https://t.me/llmtechnology_bot';
 
 (() => {
   const $ = (s, r = document) => r.querySelector(s);
