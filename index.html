@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Заказная разработка ПО и внедрение ИИ для бизнеса - LLM Technology</title>
+<meta name="description" content="LLM Technology: разработка ПО на заказ с нуля, доработка систем, интеграции, ИИ-агенты, поиск по документам и аналитика звонков. Консультация с основателем бесплатно, до 30 минут.">
+<link rel="canonical" href="https://murzzsite.github.io/llmtech-dev/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ru_RU">
+<meta property="og:site_name" content="LLM Technology">
+<meta property="og:title" content="Заказная разработка ПО и внедрение ИИ - LLM Technology">
+<meta property="og:description" content="Пишем с нуля, дорабатываем и связываем системы. ИИ ставим там, где он нужен.">
+<meta property="og:url" content="https://murzzsite.github.io/llmtech-dev/">
+<meta property="og:image" content="https://murzzsite.github.io/llmtech-dev/img/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F6F7F9">
+<link rel="icon" href="img/icon.png">
+<link rel="apple-touch-icon" href="img/icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="motion.css">
+<link rel="stylesheet" href="styles.css?v=1">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "LLM Technology",
+  "legalName": "ООО «ЛЛМ Технолоджи»",
+  "url": "https://llmtech.ru/",
+  "logo": "https://murzzsite.github.io/llmtech-dev/img/icon.png",
+  "email": "info@llmtech.ru",
+  "telephone": "+79272035862",
+  "taxID": "6319267289",
+  "address": {"@type": "PostalAddress", "addressLocality": "Самара", "addressCountry": "RU"},
+  "founder": {"@type": "Person", "name": "Валерий Студенников"},
+  "makesOffer": [
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Заказная разработка ПО: веб-приложения, личные кабинеты, backend и API"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Доработка существующих систем, интеграции и автоматизация"}},
+    {"@type": "Offer", "itemOffered": {"@type": "Service", "name": "Внедрение ИИ: агенты, поиск по документам, аналитика звонков"}}
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">К содержимому</a>
+
+<header class="header">
+  <div class="wrap header__in">
+    <a class="brand" href="#top" aria-label="LLM Technology, в начало"><img src="img/logo.svg" alt="LLM Technology" width="130" height="48"></a>
+    <nav class="nav" aria-label="Разделы">
+      <a href="#layers" data-roll>Что разрабатываем</a>
+      <a href="#fit" data-roll>Нужен ли проект</a>
+      <a href="#cases" data-roll>Кейсы</a>
+      <a href="#founder" data-roll>Кто делает</a>
+      <a href="#faq" data-roll>Вопросы</a>
+    </nav>
+    <a class="btn btn--head" href="#form">Обсудить проект</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="mnav" aria-label="Меню"><span></span><span></span></button>
+  </div>
+  <div class="mnav" id="mnav" hidden>
+    <a href="#layers">Что разрабатываем</a>
+    <a href="#fit">Нужен ли проект</a>
+    <a href="#cases">Кейсы</a>
+    <a href="#founder">Кто делает</a>
+    <a href="#faq">Вопросы</a>
+    <a href="#form">Обсудить проект</a>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="hero" id="top">
+  <div class="wrap hero__in">
+    <div class="hero__text">
+      <h1>Заказная разработка ПО и внедрение ИИ</h1>
+      <p class="hero__lead">Пишем с нуля, дорабатываем то, что уже работает, и связываем системы между собой. ИИ ставим там, где нужно понимать свободный текст, речь или документы. Остальное делает обычный код.</p>
+      <div class="hero__cta">
+        <a class="btn btn--main" href="#form" data-magnetic="0.25">Обсудить проект</a>
+        <a class="btn btn--ghost" href="#cases">Смотреть кейсы</a>
+      </div>
+      <p class="hero__note">Первая консультация с основателем бесплатная, до 30 минут. Готовое ТЗ не требуется.</p>
+    </div>
+
+    <div class="board" id="board">
+      <p class="board__t">Так устроены наши проекты. Выберите один и подвигайте блоки.</p>
+      <div class="tabs" role="group" aria-label="Проект на схеме">
+        <button type="button" data-s="calls" aria-pressed="true">Звонки клиники</button>
+        <button type="button" data-s="docs" aria-pressed="false">Мануалы станков</button>
+        <button type="button" data-s="bot" aria-pressed="false">Бот барбершопов</button>
+        <button type="button" data-s="drone" aria-pressed="false">Дрон-постамат</button>
+      </div>
+      <div class="stage" id="stage">
+        <svg class="wires" id="wires" aria-hidden="true"><path id="wire"></path><circle id="packet" r="6"></circle></svg>
+        <div id="nodes"></div>
+      </div>
+      <div class="board__foot">
+        <ul class="legend" aria-label="Обозначения">
+          <li class="k-code">обычный код</li>
+          <li class="k-ai">ИИ</li>
+          <li class="k-human">человек</li>
+        </ul>
+        <p class="board__count" id="count">ИИ в 2 блоках из 6</p>
+      </div>
+      <div class="board__info" aria-live="polite">
+        <p id="info">Записи с десятка телефонов. У телефонии нет открытого API, поэтому для выгрузки написан собственный парсер.</p>
+        <a id="caseLink" href="https://llmtech.ru/portfolio/rechevaya-analitika-zvonkov" target="_blank" rel="noopener">Открыть кейс</a>
+      </div>
+      <noscript><p class="board__t">Схема работает с включённым JavaScript. Кейсы описаны ниже.</p></noscript>
+    </div>
+  </div>
+</section>
+
+<section class="layers" id="layers" aria-labelledby="layersH">
+  <div class="layers__pin">
+    <div class="wrap layers__in">
+      <div class="layers__text">
+        <h2 id="layersH">Из каких слоёв собирается проект</h2>
+        <ol class="lay">
+          <li data-l="4" class="is-on">
+            <button type="button">Интерфейсы</button>
+            <div><p>Веб-приложения, личные кабинеты, панели управления, программы для компьютера.</p>
+            <a href="https://llmtech.ru/portfolio/skrinkast-rekorder" target="_blank" rel="noopener">Пример: ScreenStructor</a></div>
+          </li>
+          <li data-l="3">
+            <button type="button">ИИ-модули</button>
+            <div><p>Агенты и боты, поиск по документам, аналитика звонков. Там, где нужно понять свободный текст, речь или содержание документа.</p>
+            <a href="https://llmtech.ru/portfolio/cnc-rag" target="_blank" rel="noopener">Пример: CNC-RAG</a></div>
+          </li>
+          <li data-l="2">
+            <button type="button">Интеграции</button>
+            <div><p>CRM, телефония, учётные системы, почта. Если действие нельзя отменить, агент выполняет его с подтверждением человека.</p>
+            <a href="https://llmtech.ru/portfolio/rechevaya-analitika-zvonkov" target="_blank" rel="noopener">Пример: выгрузка звонков без API</a></div>
+          </li>
+          <li data-l="1">
+            <button type="button">Backend и API</button>
+            <div><p>Серверная часть под задачу, с ИИ или без него: API, очереди, мониторинг, работа под нагрузкой.</p>
+            <a href="https://llmtech.ru/portfolio/dron-postamat" target="_blank" rel="noopener">Пример: ПО дрон-постамата</a></div>
+          </li>
+          <li data-l="0">
+            <button type="button">Данные и правила</button>
+            <div><p>Ваши регламенты, расписание, цены, роли и права доступа. На этом держится всё, что выше.</p>
+            <a href="https://llmtech.ru/portfolio/neo-rent" target="_blank" rel="noopener">Пример: ценовые правила NEO RENT</a></div>
+          </li>
+        </ol>
+        <p class="layers__note">Брать всё сразу не нужно. Можно дописать один слой к системе, которая уже есть.</p>
+      </div>
+      <div class="iso" aria-hidden="true">
+        <div class="iso__world" id="world">
+          <div class="plate p0" data-l="0"><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="plate p1" data-l="1"><i></i><i></i><i></i></div>
+          <div class="plate p2" data-l="2"><i></i><i></i><i></i><i></i></div>
+          <div class="plate p3" data-l="3"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <div class="plate p4" data-l="4"><i></i><i></i><i></i></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="fit" id="fit" aria-labelledby="fitH">
+  <div class="wrap">
+    <h2 id="fitH" data-reveal>Сервис, разработка или ИИ</h2>
+    <p class="sub">Стандартную задачу часто закрывает готовый сервис. Свои правила, интерфейсы или связки между системами могут потребовать заказной разработки. Отметьте, что уже верно для вашей задачи.</p>
+    <div class="fit__grid">
+      <div class="checks">
+        <fieldset id="why">
+          <legend>Стоит ли вообще делать проект</legend>
+          <label><input type="checkbox" value="объём работы или цена ошибки оправдывают проект"><span>Объём работы или цена ошибки оправдывают проект</span></label>
+          <label><input type="checkbox" value="основной сценарий и исключения описаны"><span>Основной сценарий и существенные исключения описаны</span></label>
+        </fieldset>
+        <fieldset id="pre">
+          <legend>Что проверить перед запуском</legend>
+          <label><input type="checkbox" value="есть доступ к данным"><span>Есть доступ к данным</span></label>
+          <label><input type="checkbox" value="назначен ответственный"><span>Назначен ответственный</span></label>
+          <label><input type="checkbox" value="решено, когда задача уходит человеку"><span>Решено, когда система передаёт задачу человеку</span></label>
+        </fieldset>
+      </div>
+      <div class="verdict">
+        <div class="meter" aria-hidden="true"><span data-m></span><span data-m></span><i></i><span data-m></span><span data-m></span><span data-m></span></div>
+        <p id="verdict" aria-live="polite">Пока ничего не отмечено. С этим тоже можно прийти: на консультации разберёмся, нужен ли здесь проект.</p>
+        <button class="btn btn--main" type="button" id="takeChecks">Обсудить эту задачу</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="how" id="how" aria-labelledby="howH">
+  <div class="wrap">
+    <h2 id="howH" data-reveal>Как проверяем идею с ИИ</h2>
+    <ol class="route" id="route">
+      <li><h3>Разбираем один процесс</h3><p>На консультации обсуждаем, как он устроен сейчас. После отправляем короткое резюме.</p></li>
+      <li><h3>Договариваемся о метрике</h3><p>Заранее выбираем, что измерять и где порог качества. Например, время обработки вместе с долей ошибок.</p></li>
+      <li><h3>Делаем пилот</h3><p>Один сценарий на ваших примерах, включая случаи, когда нужен сотрудник. Заранее решаем, при каких ошибках пилот останавливается.</p></li>
+      <li><h3>Внедряем и сопровождаем</h3><p>Подключаем к вашим системам. Команда, которая запустила решение, сама его развивает.</p></li>
+    </ol>
+    <p class="how__note">Задачи без ИИ тоже берём: разработку ПО с нуля, доработки и интеграции. Стоимость рассчитываем под задачу.</p>
+  </div>
+</section>
+
+<section class="cases" id="cases" aria-labelledby="casesH">
+  <div class="wrap">
+    <h2 id="casesH" data-reveal>Что уже сделано</h2>
+
+    <a class="case" href="https://llmtech.ru/portfolio/cnc-rag" target="_blank" rel="noopener">
+      <div class="case__fig case__fig--dark"><img src="img/case-cnc.webp" alt="Интерфейс CNC-RAG: ответ по чертежу платы со ссылками на страницы" width="768" height="536" loading="lazy"></div>
+      <div class="case__body">
+        <p class="num"><b data-count="53000">53 000</b> страниц мануалов</p>
+        <h3>Поиск ответов в документации станков</h3>
+        <p>Инженер спрашивает по-русски и получает ответ со ссылкой на страницу и рисунок, в том числе по чертежам и схемам. 94,5% точности на проверочном наборе из 311 вопросов. Систему можно разместить в закрытом контуре.</p>
+        <span class="case__go">Открыть кейс CNC-RAG</span>
+      </div>
+    </a>
+
+    <a class="case case--flip" href="https://llmtech.ru/portfolio/rechevaya-analitika-zvonkov" target="_blank" rel="noopener">
+      <div class="case__fig"><img src="img/case-calls.webp" alt="Карточка звонка: расшифровка, оценка и резюме, демонстрационные данные" width="768" height="512" loading="lazy"></div>
+      <div class="case__body">
+        <p class="num"><b data-count="36000">36 000</b> минут звонков в месяц</p>
+        <h3>Речевая аналитика для аллергоцентра</h3>
+        <p>Собственная модель, дообученная на медицинских терминах, переводит разговоры в текст. Каждый проверяется по стандартам центра, руководство получает отчёты по сотрудникам.</p>
+        <span class="case__go">Открыть кейс аллергоцентра</span>
+      </div>
+    </a>
+
+    <a class="case" href="https://llmtech.ru/portfolio/bratishka-telegram-bot" target="_blank" rel="noopener">
+      <div class="case__fig case__fig--tall"><img src="img/case-bot.webp" alt="Переписка с ИИ-помощником сети «Братишка» в Telegram" width="400" height="591" loading="lazy"></div>
+      <div class="case__body">
+        <p class="num"><b data-count="15000">15 000</b>+ пользователей бота</p>
+        <h3>ИИ-помощник сети барбершопов «Братишка»</h3>
+        <p>Telegram и ВКонтакте, 46 филиалов в 7 городах. Отвечает на вопросы, помогает записаться, понимает голосовые сообщения, а сложные обращения передаёт менеджеру.</p>
+        <span class="case__go">Открыть кейс «Братишки»</span>
+      </div>
+    </a>
+
+    <h3 class="cases__more">Проекты, где ИИ не главное, и ещё</h3>
+    <ul class="shelf">
+      <li><a href="https://llmtech.ru/portfolio/dron-postamat" target="_blank" rel="noopener"><img src="img/case-postamat.webp" alt="Постамат, принимающий посылки с дрона" width="655" height="512" loading="lazy"><b>ПО для дрон-постамата</b><span>Пилот «Транспорта будущего» и «Самоката»: экран клиента, внешние сервисы и PLC-контроллеры.</span></a></li>
+      <li><a href="https://llmtech.ru/portfolio/neo-rent" target="_blank" rel="noopener"><img src="img/case-neorent.webp" alt="Витрина платформы аренды NEO RENT" width="768" height="536" loading="lazy"><b>NEO RENT, наш продукт</b><span>Платформа аренды техники: каталог, бронирование, календарь загрузки, ценовые правила, оплата.</span></a></li>
+      <li><a href="https://llmtech.ru/portfolio/xprm" target="_blank" rel="noopener"><img src="img/case-xprm.webp" alt="Отчёт об аудитории в xPRM" width="768" height="451" loading="lazy"><b>xPRM</b><span>Аналитика деловых контактов: поиск по базе, автоматические метки, отчёты об аудитории.</span></a></li>
+    </ul>
+    <ul class="lines">
+      <li><a href="https://llmtech.ru/portfolio/skrinkast-rekorder" target="_blank" rel="noopener"><b>ScreenStructor</b><span>Программа для Windows и macOS записывает экран и действия пользователя для интерактивных курсов</span></a></li>
+      <li><a href="https://llmtech.ru/callscore" target="_blank" rel="noopener"><b>CallScore</b><span>Наш готовый сервис речевой аналитики, если своя разработка не нужна</span></a></li>
+      <li><a href="https://llmtech.ru/portfolio/neuroposter" target="_blank" rel="noopener"><b>NeuroPoster</b><span>Наш сервис: находит материалы, переписывает с помощью ИИ и публикует в Telegram по расписанию</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="founder" id="founder" aria-labelledby="founderH">
+  <div class="wrap founder__in">
+    <img class="founder__ph" src="img/valery.webp" alt="Валерий Студенников, основатель LLM Technology" width="300" height="366" loading="lazy">
+    <div>
+      <h2 id="founderH">Валерий Студенников</h2>
+      <p class="founder__role">Основатель LLM Technology, Самара. Работаем удалённо.</p>
+      <ul class="facts">
+        <li>Сооснователь и бывший технический директор REG.RU, крупнейшего регистратора доменов в РФ</li>
+        <li>Создал отдел анализа данных REG.RU и три года им руководил</li>
+        <li>Преподаёт IT-дисциплины в Самарском университете, автор курсов по управлению и культуре разработки ПО</li>
+      </ul>
+      <p class="founder__team">Проект ведут инженеры: задачу с вами разбирают те же разработчики, которые будут её делать, и вопросы решаются напрямую.</p>
+      <p class="founder__links">
+        <a href="https://oboz.info/kak-samarskij-ajtishnik-postroil-krupnejshuyu-v-rossii-kompaniyu-po-registratsii-domenov/" target="_blank" rel="noopener">Статья в СМИ</a>
+        <a href="https://vkvideo.ru/video-26230866_456249355" target="_blank" rel="noopener">Интервью ГТРК</a>
+        <a href="https://habr.com/ru/users/xtrueman/" target="_blank" rel="noopener">Хабр</a>
+        <a href="https://llmtech.ru/certificates" target="_blank" rel="noopener">Сертификаты</a>
+      </p>
+    </div>
+  </div>
+</section>
+
+<section class="guide" id="guide" aria-labelledby="guideH">
+  <div class="wrap guide__in">
+    <div>
+      <h2 id="guideH">Где бизнесу поможет ИИ и когда нужна разработка на заказ</h2>
+      <p>Короткий гайд с четырьмя типами задач и критериями готовности. Или три вопроса боту про вашу задачу: в конце разбор, что подойдёт.</p>
+    </div>
+    <div class="guide__cta">
+      <a class="btn btn--main" href="https://guide-generator.leestygpt.workers.dev/g/xtrueman-llmtech" target="_blank" rel="noopener">Читать гайд</a>
+      <a class="btn btn--ghost" href="https://t.me/trip_wire_super_bot?start=db32fa9ea54e" data-bot target="_blank" rel="noopener">Ответить на три вопроса в боте</a>
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="faq" aria-labelledby="faqH">
+  <div class="wrap faq__in">
+    <h2 id="faqH">Вопросы до старта</h2>
+    <div>
+      <details><summary>Сколько стоит разработка?</summary><p>Стоимость рассчитываем под задачу: после того как разберём процесс. Консультация, с которой всё начинается, бесплатная.</p></details>
+      <details><summary>Нужно готовое техническое задание?</summary><p>Нет. Напишите, что хотите разработать, доработать или автоматизировать, и какой результат нужен.</p></details>
+      <details><summary>Подключите к нашей CRM и другим системам?</summary><p>Разрабатываем под ваши действующие системы и правила. Что и как подключается, разбираем до сметы. Если у системы нет открытого API, это тоже обсуждаемо: в проекте для аллергоцентра мы написали собственный парсер.</p></details>
+      <details><summary>Что будет с нестандартным запросом?</summary><p>Заранее решаем, когда система передаёт задачу человеку. На пилоте такие случаи проверяются на ваших примерах.</p></details>
+      <details><summary>Как понять, что внедрение оправдает затраты?</summary><p>Поэтому сначала пилот с метрикой пользы и порогом качества. Вы видите цифры по одному сценарию до большого внедрения.</p></details>
+      <details><summary>Можно ли оставить данные внутри компании?</summary><p>Это обсуждается на разборе. Пример: CNC-RAG можно разместить на локальных моделях в закрытом контуре, весь стек помещается на одной видеокарте.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="form" aria-labelledby="formH">
+  <div class="wrap contact__in">
+    <div>
+      <h2 id="formH">Обсудить проект</h2>
+      <p>Напишите, что хотите разработать, доработать или автоматизировать, и какой результат нужен. Готовое ТЗ не требуется. Первая консультация с основателем бесплатная, до 30 минут.</p>
+      <ul class="direct">
+        <li><a href="https://t.me/xtrueman" target="_blank" rel="noopener">Telegram: @xtrueman</a></li>
+        <li><a href="mailto:info@llmtech.ru">info@llmtech.ru</a></li>
+        <li><a href="tel:+79272035862">+7 927 203-58-62</a></li>
+      </ul>
+    </div>
+    <form class="form" id="leadForm" novalidate>
+      <label>Имя<input name="name" autocomplete="name" required></label>
+      <label>Телефон или Telegram<input name="contact" autocomplete="tel" required></label>
+      <label>Компания <small>необязательно</small><input name="company" autocomplete="organization"></label>
+      <label>Что нужно
+        <select name="topic">
+          <option>Разработать с нуля</option>
+          <option>Доработать существующую систему</option>
+          <option>Связать системы, автоматизировать</option>
+          <option>Внедрить ИИ: агент, бот, документы, звонки</option>
+          <option>Пока не знаю, нужна консультация</option>
+        </select>
+      </label>
+      <label>Задача <small>необязательно</small><textarea name="message" rows="4"></textarea></label>
+      <input class="hp" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <label class="form__ok"><input type="checkbox" name="consent" required><span>Даю согласие на обработку персональных данных по <a href="privacy.html" target="_blank" rel="noopener">политике конфиденциальности</a></span></label>
+      <button class="btn btn--main" type="submit">Отправить заявку</button>
+      <p class="form__msg" id="formMsg" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="footer">
+  <div class="wrap">
+    <p>ООО «ЛЛМ Технолоджи», Самара. ОГРН 1256300017368, ИНН 6319267289, КПП 631901001</p>
+    <p><a href="https://llmtech.ru/" target="_blank" rel="noopener">llmtech.ru</a><a href="privacy.html">Политика конфиденциальности</a></p>
+  </div>
+</footer>
+
+<script src="motion.js" defer></script>
+<script src="script.js?v=1" defer></script>
+<script src="cookie.js" defer></script>
+</body>
+</html>
